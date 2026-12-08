@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17cn免费 - 开放型中文创作者协作平台 | 17cn免费</title>
+<meta name="description" content="17cn免费是面向中文创作者与团队的开放协作平台，提供免费工具、内容共创与资源共享，帮助个人与品牌低成本高效落地创意。">
+<meta name="keywords" content="17cn免费,中文创作者,免费工具,开放协作,内容共创">
+<meta name="author" content="17cn免费">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.17cn.example/">
+<meta property="og:title" content="17cn免费_开放型中文创作者协作平台">
+<meta property="og:description" content="17cn免费聚焦免费工具与开放协作，服务中文创作者的内容生产与团队协同。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "17cn免费",
+  "url": "https://www.17cn.example/",
+  "description": "17cn免费是面向中文创作者与团队的开放协作平台，提供免费工具、内容共创与资源共享。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "17cn免费",
+    "url": "https://www.17cn.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0b3fa8;
+  --brand-soft:#e8f1ff;
+  --accent:#ff7a3d;
+  --accent-soft:#fff1e9;
+  --ink:#16233a;
+  --ink-2:#3c4a63;
+  --muted:#6b7a92;
+  --line:#dfe6f0;
+  --bg:#f6f9fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,35,58,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-deep);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(100% - 2.4rem,var(--max));margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,249,254,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;min-height:66px;}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.22rem;font-weight:800;letter-spacing:.3px;color:var(--ink);flex-shrink:0;}
+.logo:hover{text-decoration:none;color:var(--ink);}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--brand),#49b3ff);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.logo small{display:block;font-size:.62rem;font-weight:600;color:var(--muted);letter-spacing:1.5px;line-height:1;}
+.nav-menu{display:flex;gap:.25rem;margin-left:auto;list-style:none;padding:0;}
+.nav-menu a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.93rem;font-weight:600;color:var(--ink-2);
+}
+.nav-menu a:hover,.nav-menu a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.nav-actions{display:flex;align-items:center;gap:.5rem;flex-shrink:0;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.25rem;border-radius:10px;font-weight:700;font-size:.92rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+  font-family:inherit;line-height:1.2;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,235,.28);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);text-decoration:none;transform:translateY(-2px);}
+.btn-accent{background:var(--accent);color:#fff;}
+.btn-accent:hover{background:#e9652c;color:#fff;text-decoration:none;transform:translateY(-2px);}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.2s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* Hero */
+.hero{
+  padding:3.4rem 0 3rem;
+  background:radial-gradient(900px 400px at 15% -10%,#dcebff 0%,transparent 70%),
+             radial-gradient(700px 380px at 92% 10%,#ffe6d8 0%,transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .85rem;font-size:.78rem;font-weight:700;color:var(--brand-deep);letter-spacing:.5px;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.5px;font-weight:900;}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:36em;margin:0 0 1.5rem;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;border-top:1px dashed var(--line);padding-top:1.2rem;}
+.hero-stats div b{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2;}
+.hero-stats div span{font-size:.8rem;color:var(--muted);}
+.hero-visual{position:relative;}
+.hero-card{
+  background:var(--card);border-radius:22px;box-shadow:var(--shadow);padding:1.3rem;border:1px solid var(--line);
+}
+.hero-card h3{margin:.1rem 0 .8rem;font-size:.95rem;color:var(--ink-2);}
+.mini-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;}
+.mini-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:var(--brand-soft);
+  border-radius:12px;padding:.7rem .85rem;font-size:.88rem;color:var(--ink-2);
+}
+.mini-list .dot{width:22px;height:22px;border-radius:7px;background:var(--brand);color:#fff;font-size:.72rem;display:grid;place-items:center;flex-shrink:0;font-weight:800;}
+.badge-float{
+  position:absolute;right:-12px;bottom:-16px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.65rem .9rem;box-shadow:var(--shadow);font-size:.8rem;font-weight:700;color:var(--brand-deep);
+}
+.badge-float b{color:var(--accent);}
+
+/* Sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head .kicker{font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase;}
+h2{font-size:clamp(1.45rem,2.8vw,2rem);margin:.35rem 0 .7rem;letter-spacing:-.3px;font-weight:850;}
+h3{font-size:1.08rem;margin:0 0 .4rem;font-weight:800;}
+.section-head p{color:var(--ink-2);margin:0;}
+
+/* Grid cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 14px rgba(22,35,58,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d8f8;}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.9rem;
+}
+.card p{color:var(--muted);font-size:.92rem;margin:0 0 .8rem;}
+.card ul{margin:.35rem 0 0;padding-left:1.15rem;color:var(--ink-2);font-size:.9rem;}
+.card ul li{margin-bottom:.25rem;}
+.tag{
+  display:inline-block;background:var(--accent-soft);color:#b3480f;border-radius:999px;
+  font-size:.72rem;font-weight:700;padding:.18rem .65rem;margin-top:auto;align-self:flex-start;
+}
+
+/* Tools filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.85rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.tool-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;}
+.tool{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.15rem 1.25rem;
+  transition:box-shadow .2s,border-color .2s,transform .2s;
+}
+.tool:hover{box-shadow:var(--shadow);border-color:#c3d8f8;transform:translateY(-3px);}
+.tool .tool-top{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-bottom:.5rem;}
+.tool .tool-top h3{margin:0;font-size:1rem;}
+.free-pill{background:#e9f9ef;color:#14713a;font-size:.7rem;font-weight:800;padding:.16rem .55rem;border-radius:999px;white-space:nowrap;}
+.tool p{margin:0;font-size:.88rem;color:var(--muted);}
+.tool .count{font-size:.78rem;color:var(--brand);font-weight:700;margin-top:.7rem;display:block;}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split img{border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line);}
+.split .txt h2{margin-top:0;}
+.checklist{list-style:none;padding:0;margin:1rem 0 1.4rem;display:grid;gap:.65rem;}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2);}
+.checklist .ok{
+  width:20px;height:20px;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;font-size:.7rem;font-weight:900;flex-shrink:0;margin-top:.2rem;
+}
+
+/* Timeline / news */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:88px 1fr auto;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#c3d8f8;box-shadow:var(--shadow);}
+.news-date{text-align:center;border-right:1px solid var(--line);padding-right:.9rem;}
+.news-date b{display:block;font-size:1.25rem;color:var(--brand-deep);line-height:1.1;}
+.news-date span{font-size:.72rem;color:var(--muted);}
+.news-item h3{font-size:.98rem;margin:0 0 .2rem;}
+.news-item p{margin:0;font-size:.85rem;color:var(--muted);}
+.cat{font-size:.7rem;font-weight:800;color:var(--accent);letter-spacing:.5px;}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:860px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-family:inherit;font-size:.97rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .mark{font-size:1.1rem;color:var(--brand);transition:transform .25s;flex-shrink:0;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-a p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-2);}
+.faq-item.open .faq-a{max-height:320px;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#3b9bff);
+  border-radius:22px;color:#fff;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 16px 40px rgba(11,63,168,.28);
+}
+.cta-band h2{color:#fff;margin-top:0;}
+.cta-band p{color:#dbe8ff;max-width:44em;margin:0 auto 1.5rem;}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-deep);border-color:#fff;}
+.cta-band .btn-accent{background:var(--accent);}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;}
+
+/* Footer */
+.site-footer{background:#0e1a30;color:#c2cee2;padding:3rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.5px;}
+.site-footer p{font-size:.86rem;color:#94a4bf;margin:0 0 .8rem;line-height:1.8;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.site-footer ul a{color:#b7c5db;font-size:.86rem;}
+.site-footer ul a:hover{color:#fff;}
+.social{display:flex;gap:.6rem;margin-top:.8rem;}
+.social button{
+  width:36px;height:36px;border-radius:9px;border:1px solid #2a3b58;background:#15233b;color:#c2cee2;
+  cursor:pointer;font-size:.8rem;font-weight:700;font-family:inherit;transition:.18s;
+}
+.social button:hover{background:var(--brand);border-color:var(--brand);color:#fff;}
+.footer-bottom{border-top:1px solid #223252;margin-top:2.2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#7f90ac;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#16233a;color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.86rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:200;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* Engagement bar */
+.engage{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem;}
+.engage button{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.45rem 1rem;font-size:.85rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:.18s;
+}
+.engage button:hover{border-color:var(--brand);color:var(--brand-deep);}
+.engage button.liked{background:#ffeef5;border-color:#ff8ab5;color:#c81e63;}
+.engage button.saved{background:#fff6e8;border-color:#f7b955;color:#a56600;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-stats{gap:1.2rem;}
+}
+@media (max-width:860px){
+  .nav-toggle{display:flex;}
+  .nav-menu{
+    position:absolute;left:0;right:0;top:66px;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 1.2rem 1rem;gap:.15rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav-menu.open{display:flex;}
+  .nav-menu a{padding:.7rem .8rem;font-size:.95rem;}
+  .nav-actions .btn-ghost{display:none;}
+  .nav-wrap{position:relative;}
+}
+@media (max-width:600px){
+  section{padding:2.4rem 0;}
+  .hero{padding:2.4rem 0 2rem;}
+  .news-item{grid-template-columns:64px 1fr;gap:.8rem;}
+  .news-item .cat{grid-column:1/-1;justify-self:start;}
+  .news-date{border-right:1px solid var(--line);padding-right:.6rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-band{padding:2rem 1.2rem;border-radius:16px;}
+  .hero-stats div b{font-size:1.15rem;}
+  .badge-float{right:6px;bottom:-10px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="17cn免费 首页">
+      <span class="logo-mark">17</span>
+      <span>17cn免费<small>OPEN CREATE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#overview">平台概览</a></li>
+        <li><a href="#tools">免费工具</a></li>
+        <li><a href="#collab">协作方式</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#collab">了解协作</a>
+      <a class="btn btn-primary" href="#join">免费加入</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><i></i> 开放 · 免费 · 中文优先</span>
+        <h1 id="hero-title"><em>17cn免费</em>：让每个中文创作者都用得起好工具</h1>
+        <p class="lead">17cn免费是一个开放型中文创作者协作平台。我们把内容生产需要的编辑器、素材整理、协作看板与发布辅助集合在一起，核心能力长期免费开放，让个人创作者、小型品牌与自由团队都能低成本把想法变成作品。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#join">立即免费加入</a>
+          <a class="btn btn-ghost" href="#tools">浏览免费工具</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div role="listitem"><b>36+</b><span>免费工具模块</span></div>
+          <div role="listitem"><b>12.8万</b><span>中文创作者使用者</span></div>
+          <div role="listitem"><b>4.9/5</b><span>社区满意度评分</span></div>
+        </div>
+        <div class="engage">
+          <button id="likeBtn" type="button" aria-pressed="false">👍 点赞 <span id="likeCount">1284</span></button>
+          <button id="saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+          <button id="copyBtn" type="button">🔗 复制链接</button>
+          <button id="shareBtn" type="button">📤 分享提示</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <h3>今日免费开放清单</h3>
+          <ul class="mini-list">
+            <li><span class="dot">编</span><span>长文编辑器：自动保存、版本回溯、协作批注</span></li>
+            <li><span class="dot">素</span><span>素材库：免费商用图标、配色方案与版式模板</span></li>
+            <li><span class="dot">协</span><span>协作看板：任务分配、进度视图、多人同屏</span></li>
+            <li><span class="dot">发</span><span>发布助手：多平台格式转换与标题体检</span></li>
+          </ul>
+        </div>
+        <div class="badge-float">本周新增免费额度 <b>+3 项</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section id="overview" aria-labelledby="overview-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Platform Overview</span>
+        <h2 id="overview-title">17cn免费在解决什么问题</h2>
+        <p>内容行业从来不缺创意，缺的是把创意稳定落地的低成本路径。17cn免费围绕“写、改、配、发、复盘”五个环节，把过去需要多个付费软件拼接的流程，收拢到一个中文友好的工作台里。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">✍️</div>
+          <h3>低门槛的内容生产</h3>
+          <p>不需要额外安装软件，打开浏览器即可写作、排版与导出。对刚起步的创作者，免费功能已经覆盖日常更新所需。</p>
+          <ul>
+            <li>中文标点与段落自动校正</li>
+            <li>草稿云端保存，换设备继续</li>
+            <li>一键导出图文与长图</li>
+          </ul>
+          <span class="tag">入门首选</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>团队协作不再各自为战</h3>
+          <p>把选题、素材、审核、发布拆成可追踪的任务，谁在做什么一目了然。小团队也能用免费席位完成一次完整的内容排期。</p>
+          <ul>
+            <li>任务看板与截止提醒</li>
+            <li>评论批注集中在段落旁</li>
+            <li>角色权限分级设置</li>
+          </ul>
+          <span class="tag">小团队友好</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📚</div>
+          <h3>可持续的资源积累</h3>
+          <p>每次发布的内容都会沉淀到个人素材库，标签化检索让旧内容重新被利用，减少重复劳动。</p>
+          <ul>
+            <li>按主题、平台、时间多维筛选</li>
+            <li>常用模板收藏复用</li>
+            <li>内容表现数据汇总</li>
+          </ul>
+          <span class="tag">长期复用</span>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2.6rem;">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="几位中文创作者围坐讨论选题，桌上放着笔记本电脑与笔记" loading="lazy" width="900" height="600">
+        <div class="txt">
+          <h2>为什么叫“免费”，以及免费到什么程度</h2>
+          <p>17cn免费的定位很明确：基础能力不设付费墙。编辑器、素材基础库、三人以下协作席位、导出水印去除等核心项长期开放，让个人创作者先跑通流程，再决定是否升级。</p>
+          <p>我们相信内容生态的健康来自更多普通人的参与，而不是少数团队的效率竞赛。因此平台在免费额度上保持克制透明，不设隐藏门槛，也不以强制弹窗打断创作。</p>
+          <ul class="checklist">
+            <li><span class="ok">✓</span>核心编辑器与导出功能长期免费</li>
+            <li><span class="ok">✓</span>基础素材库可免费商用授权</li>
+            <li><span class="ok">✓</span>小团队免费协作席位满足起步阶段</li>
+            <li><span class="ok">✓</span>不强制绑定支付方式即可使用</li>
+          </ul>
+          <a class="btn btn-primary" href="#join">查看免费权益清单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools -->
+  <section id="tools" aria-labelledby="tools-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Free Toolkit</span>
+        <h2 id="tools-title">免费工具清单：按创作场景挑选</h2>
+        <p>下面这些模块都包含在免费范围内，可按内容类型快速筛选。选择标签后，列表会立即显示对应工具。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="工具类型筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="write" type="button">写作编辑</button>
+        <button class="chip" data-filter="design" type="button">视觉素材</button>
+        <button class="chip" data-filter="team" type="button">团队协作</button>
+        <button class="chip" data-filter="publish" type="button">发布辅助</button>
+      </div>
+      <div class="tool-list" id="toolList" aria-live="polite">
+        <article class="tool" data-cat="write">
+          <div class="tool-top"><h3>长文编辑器</h3><span class="free-pill">免费</span></div>
+          <p>支持大纲视图、自动保存与版本回溯，中文标点智能校正，适合公众号长文与专栏连载。</p>
+          <span class="count">已服务 6.2 万篇文稿</span>
+        </article>
+        <article class="tool" data-cat="write">
+          <div class="tool-top"><h3>标题体检</h3><span class="free-pill">免费</span></div>
+          <p>输入标题即可获得长度、信息量与可读性提示，帮助标题更自然通顺，避免堆砌。</p>
+          <span class="count">日均检测 1.1 万次</span>
+        </article>
+        <article class="tool" data-cat="design">
+          <div class="tool-top"><h3>配色方案库</h3><span class="free-pill">免费</span></div>
+          <p>按行业与情绪分类的中文配色组合，直接复制色值到设计稿或网页中。</p>
+          <span class="count">收录 420 组方案</span>
+        </article>
+        <article class="tool" data-cat="design">
+          <div class="tool-top"><h3>版式模板</h3><span class="free-pill">免费</span></div>
+          <p>封面、信息长图与活动海报模板，替换文字即可导出，适配主流社交平台尺寸。</p>
+          <span class="count">每月更新 30 套</span>
+        </article>
+        <article class="tool" data-cat="team">
+          <div class="tool-top"><h3>协作看板</h3><span class="free-pill">免费</span></div>
+          <p>选题池、撰写中、待审核、已发布四列视图，免费席位即可满足三人小队排期。</p>
+          <span class="count">团队平均提效 27%</span>
+        </article>
+        <article class="tool" data-cat="team">
+          <div class="tool-top"><h3>段落批注</h3><span class="free-pill">免费</span></div>
+          <p>审核意见固定显示在对应段落旁，修改状态可勾选，避免来回传文件。</p>
+          <span class="count">累计批注 88 万条</span>
+        </article>
+        <article class="tool" data-cat="publish">
+          <div class="tool-top"><h3>多平台格式转换</h3><span class="free-pill">免费</span></div>
+          <p>一次排版，转换为多个平台适配格式，减少复制粘贴导致的样式错乱。</p>
+          <span class="count">支持 9 个平台</span>
+        </article>
+        <article class="tool" data-cat="publish">
+          <div class="tool-top"><h3>发布检查清单</h3><span class="free-pill">免费</span></div>
+          <p>图片 alt、链接有效性、关键词分布逐项检查，发布前少踩坑。</p>
+          <span class="count">平均减少 4 类错误</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collab -->
+  <section id="collab" aria-labelledby="collab-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">How We Work</span>
+        <h2 id="collab-title">从灵感到发布，四步走完一个内容周期</h2>
+        <p>工具只是入口，真正影响产出的是流程。17cn免费把内容周期拆成可执行的阶段，每一步都有对应的免费功能承接。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>选题收集</h3>
+          <p>把灵感统一放进选题池，按热度与难度排序。团队成员可以投票，避免好选题被遗漏。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>分工撰写</h3>
+          <p>任务指派后有明确截止时间，编辑器自动保存草稿，多人并行不会互相覆盖。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>审校批注</h3>
+          <p>审校人直接在段落旁留言，作者逐条处理并勾选完成，问题不再淹没在聊天记录里。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>发布复盘</h3>
+          <p>发布后回到看板记录数据与经验，形成可检索的复盘笔记，为下一轮选题提供依据。</p>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2.8rem;">
+        <div class="txt">
+          <h2>适合哪些人在 17cn免费 上工作</h2>
+          <p>我们不假设用户都有专业背景。无论是刚开设账号的写作新人、需要稳定更新的品牌内容岗，还是两三个人组成的自由工作室，都能在这里找到顺手的位置。</p>
+          <ul class="checklist">
+            <li><span class="ok">✓</span>个人创作者：需要免费、稳定、不打断的写作环境</li>
+            <li><span class="ok">✓</span>品牌内容岗：需要可追踪的排期与审核记录</li>
+            <li><span class="ok">✓</span>自由团队：需要低成本协作与素材共享</li>
+            <li><span class="ok">✓</span>学生与社团：需要在预算内完成完整内容项目</li>
+          </ul>
+          <p>平台在界面语言、标点规则与导出格式上都以中文场景为优先，减少在英文工具之间来回切换的摩擦。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=900&q=70" alt="中文内容团队在开放式办公区共同查看协作看板" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="news-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Updates</span>
+        <h2 id="news-title">平台动态与创作者观察</h2>
+        <p>围绕中文内容生产的变化，我们定期整理平台更新与社区实践，方便你判断哪些能力值得先用起来。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>12/03</b><span>2026</span></div>
+          <div>
+            <h3>长文编辑器上线“版本对比”视图</h3>
+            <p>修改前后可并排查看差异，协作审核时更快定位改动内容，免费账户同样可用。</p>
+          </div>
+          <span class="cat">产品更新</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11/26</b><span>2026</span></div>
+          <div>
+            <h3>素材库新增 60 组中文场景配色</h3>
+            <p>覆盖教育、消费与生活方式类内容，配色方案均标注了可读性对比建议。</p>
+          </div>
+          <span class="cat">素材更新</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11/18</b><span>2026</span></div>
+          <div>
+            <h3>社区访谈：三人小队如何稳定周更</h3>
+            <p>来自生活方式账号的实践分享：用选题池与批注把沟通成本降到最低。</p>
+          </div>
+          <span class="cat">社区实践</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11/09</b><span>2026</span></div>
+          <div>
+            <h3>发布检查清单加入图片 alt 校验</h3>
+            <p>帮助创作者补齐无障碍信息，同时让图片在搜索与推荐场景中更容易被理解。</p>
+          </div>
+          <span class="cat">功能升级</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>10/30</b><span>2026</span></div>
+          <div>
+            <h3>免费席位扩展至五人协作</h3>
+            <p>面向学生社团与小团队，免费协作席位从三人提升至五人，不再限制看板数量。</p>
+          </div>
+          <span class="cat">权益调整</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于 17cn免费 的常见疑问</h2>
+        <p>如果你正打算开始使用，先看看这些问题是否也在你心里。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">17cn免费的免费范围会随时变化吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>核心编辑器、基础素材库、五人以内协作席位与导出功能为长期免费项，调整前会提前在平台动态中公示，并保留已开始项目的原有权限。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">使用免费素材需要署名吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>基础素材库内的图标、配色与模板可免费用于商业内容，不强制署名；少量特别标注的素材会在详情页说明使用条件，导出时也会提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">团队协作席位如何计算？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>按实际参与编辑与审核的账号计算，仅查看数据的访客账号不占席位。免费账户默认提供五个协作席位，满足大多数小型内容团队。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容数据存储在哪里，是否安全？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>草稿与素材存储在平台云端，传输过程加密，并支持随时导出全部内容。账号支持二次验证，团队空间可设置成员权限。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以在手机上完成写作与审核吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>平台采用响应式布局，手机浏览器可完成写作、批注与看板操作。复杂排版建议在平板或电脑上进行，预览效果更接近最终发布样式。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="join-title">现在加入 17cn免费，把下一个想法写出来</h2>
+        <p>无需绑定支付方式，注册后即可使用核心编辑、素材与协作功能。我们更希望你先体验完整流程，再决定是否深入使用。</p>
+        <div class="cta-actions">
+          <a class="btn btn-accent" href="#top">免费注册账号</a>
+          <a class="btn btn-ghost" href="#tools">再看一遍工具清单</a>
+        </div>
+        <div class="engage" style="justify-content:center;margin-top:1.4rem;">
+          <button id="likeBtn2" type="button" aria-pressed="false">👍 为平台点赞 <span id="likeCount2">1284</span></button>
+          <button id="saveBtn2" type="button" aria-pressed="false">☆ 收藏本页</button>
+          <button id="copyBtn2" type="button">🔗 复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>17cn免费</h4>
+        <p>开放型中文创作者协作平台。核心工具长期免费，服务个人创作者、品牌内容团队与自由工作室，让内容生产更轻、更稳、更可持续。</p>
+        <div class="social" aria-label="社区入口">
+          <button type="button" data-toast="已复制社区入口链接">社区</button>
+          <button type="button" data-toast="已复制投稿邮箱">投稿</button>
+          <button type="button" data-toast="已复制合作联系邮箱">合作</button>
+        </div>
+      </div>
+      <div>
+        <h4>平台</h4>
+        <ul>
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#tools">免费工具</a></li>
+          <li><a href="#collab">协作方式</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">免费注册</a></li>
+          <li><a href="#tools">素材使用说明</a></li>
+          <li><a href="#collab">团队席位说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="#join">内容合作咨询</a></li>
+          <li><a href="#faq">数据与安全</a></li>
+          <li><a href="#news">更新日志</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 17cn免费 开放创作平台 · 保留所有权利</span>
+      <span>以中文场景为优先，持续开放核心能力</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  if(navToggle && navMenu){
+    navToggle.addEventListener('click', function(){
+      var open = navMenu.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    navMenu.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        navMenu.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Tool filter
+  var chips = document.querySelectorAll('.chip');
+  var tools = document.querySelectorAll('#toolList .tool');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      tools.forEach(function(t){
+        var match = (f === 'all' || t.getAttribute('data-cat') === f);
+        t.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      showToast(f === 'all' ? '已显示全部免费工具' : '已筛选 ' + visible + ' 个免费工具');
+    });
+  });
+
+  // Like (with cross-sync)
+  var liked = false;
+  var baseLike = 1284;
+  var likeBtn = document.getElementById('likeBtn');
+  var likeBtn2 = document.getElementById('likeBtn2');
+  var likeCount = document.getElementById('likeCount');
+  var likeCount2 = document.getElementById('likeCount2');
+  function renderLike(){
+    var n = baseLike + (liked ? 1 : 0);
+    if(likeCount) likeCount.textContent = n;
+    if(likeCount2) likeCount2.textContent = n;
+    [likeBtn, likeBtn2].forEach(function(b){
+      if(!b) return;
+      b.classList.toggle('liked', liked);
+      b.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  }
+  function toggleLike(){
+    liked = !liked;
+    renderLike();
+    showToast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  }
+  if(likeBtn) likeBtn.addEventListener('click', toggleLike);
+  if(likeBtn2) likeBtn2.addEventListener('click', toggleLike);
+
+  // Save
+  var saved = false;
+  var saveBtn = document.getElementById('saveBtn');
+  var saveBtn2 = document.getElementById('saveBtn2');
+  function toggleSave(){
+    saved = !saved;
+    [saveBtn, saveBtn2].forEach(function(b){
+      if(!b) return;
+      b.classList.toggle('saved', saved);
+      b.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      b.textContent = saved ? '★ 已收藏' : '☆ 收藏本页';
+    });
+    showToast(saved ? '已收藏本页，可在浏览器书签中找回' : '已取消收藏');
+  }
+  if(saveBtn) saveBtn.addEventListener('click', toggleSave);
+  if(saveBtn2) saveBtn2.addEventListener('click', toggleSave);
+
+  // Copy link
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('链接地址：' + url);
+    }
+  }
+  var copyBtn = document.getElementById('copyBtn');
+  var copyBtn2 = document.getElementById('copyBtn2');
+  if(copyBtn) copyBtn.addEventListener('click', copyLink);
+  if(copyBtn2) copyBtn2.addEventListener('click', copyLink);
+
+  // Share hint
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      showToast('可分享到常用社交平台，或直接复制链接发送给伙伴');
+    });
+  }
+
+  // Footer toast buttons
+  document.querySelectorAll('[data-toast]').forEach(function(b){
+    b.addEventListener('click', function(){ showToast(b.getAttribute('data-toast')); });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
